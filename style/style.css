@@ -1,0 +1,117 @@
+/* .container-fixo {
+    width: 800px;
+    background-color: #ffcccc;
+    border: 2px solid red;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+.container-fluido {
+    width: 80%;
+    max-width: 800px;
+    background-color: #ccffcc;
+    border: 2px solid red;
+    margin-bottom: 20px;
+    padding: 20px;
+} */
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Zen+Dots&display=swap');
+
+body {
+    font-family: sans-serif;
+    padding: 20px;
+    background-color: beige;
+}
+
+h1 {
+    font-family: 'Zen Dots';
+    text-align: center;
+    margin-top: 2%;
+}
+
+h2 {
+    text-align: center;
+    font-size: 22px;
+}
+
+.card_3 h2 {
+    color: #ffff
+}
+
+img {
+    width: 300px;
+    height: 270px;
+}
+
+.galeria {
+    margin-top: 4%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.card_1 {
+    width: 30%;
+    overflow: hidden;
+    max-width: 800px;
+    background-color: #D97A2B;
+    border: 4px solid #a3500b;
+    margin-bottom: 20px;
+    padding: 10px;
+    padding-right: 10px;
+}
+
+.card_2 {
+    width: 30%;
+    overflow: hidden;
+    max-width: 800px;
+    background-color: #5EC2D6;
+    border: 4px solid #137a8f;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+
+.card_3 {
+    width: 30%;
+    overflow: hidden;
+    max-width: 800px;
+    background-color: #2E7D32;
+    border: 4px solid #2a4d2c;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+
+.card_1 img {
+    width: 100%;
+    display: block;
+}
+
+.card_2 img {
+    width: 100%;
+    display: block;
+}
+
+.card_3 img {
+    width: 100%;
+    display: block;
+}
+
+.card_3 p {
+    color: #ffff
+}
+
+p {
+    text-align: justify;
+    font-size: 17px;
+}
+
+@media (max-width: 600px) {
+    .card_1 {
+        width: 100%;
+    }
+    .card_2 {
+        width: 100%;
+    }
+    .card_3 {
+        width: 100%;
+    }
+}
